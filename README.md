@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="app-memory — Keep the day, privately — encrypted at rest with a key only you hold, and the export is the only way out." width="100%">
+  <img src="assets/readme/card.svg" alt="app-memory: Keep the day, privately - encrypted at rest with a key only you hold, and the export is the only way out." width="100%">
 </p>
 <!-- visual:end -->
 
