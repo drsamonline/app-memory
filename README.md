@@ -84,6 +84,12 @@ node tests/ui-tests.js        # the page in jsdom — 22 assertions (real WebCry
 node tests/page-smoke.js      # every local src/href resolves, nothing off-origin
 ```
 
+`node test-node.js` runs all 5 suites in one go and prints the total, which is the number this section states:
+
+```
+75 passed, 0 failed
+```
+
 Mutation-tested six ways on 26/11/2026, each red: plaintext written instead of ciphertext (5 failures),
 search ignoring the query (3), a wordless clip dropped (4), a short passphrase accepted (3), a broken
 store becoming a fresh one (4), and the salt not being stored (2). Two of them crashed the suite before
